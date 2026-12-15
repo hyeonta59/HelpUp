@@ -1,6 +1,7 @@
 # 🚨 HelpUp (헬프업)
 
 ## 📌 Overview
+<img width="952" height="516" alt="image" src="https://github.com/user-attachments/assets/64cf6472-69b4-4cfe-a917-8dbc22fefa4f" />
 
 응급 상황 시 사용자가 신속하고 직관적으로 구조 요청과 위치 정보를 전송하고, 상황별 응급 처치 안내를 받을 수 있도록 설계된 안드로이드 기반 긴급 대응 애플리케이션입니다.
 
